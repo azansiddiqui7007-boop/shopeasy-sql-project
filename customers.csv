@@ -1,0 +1,61 @@
+customer_id,first_name,last_name,email,phone,city,state,signup_date,loyalty_tier
+1,Ishaan,Singh,ishaan.singh95@example.com,9321819600,Kanpur,Uttar Pradesh,2022-04-06,Bronze
+2,Kavita,Pandey,kavita.pandey72@example.com,9863794026,Kanpur,Uttar Pradesh,2022-04-07,Bronze
+3,Rahul,Khan,rahul.khan12@example.com,9559407816,Lucknow,Uttar Pradesh,2022-04-08,Silver
+4,Isha,Pandey,isha.pandey74@example.com,9103413164,Bengaluru,Karnataka,2022-04-09,Silver
+5,Priya,Mishra,priya.mishra46@example.com,9419283276,Bengaluru,Karnataka,2022-04-10,Platinum
+6,Ishaan,Kapoor,ishaan.kapoor88@example.com,9030564139,Mumbai,Maharashtra,2022-04-11,Silver
+7,Rahul,Das,rahul.das83@example.com,9423884969,Hyderabad,Telangana,2022-04-12,Bronze
+8,Rohan,Bose,rohan.bose12@example.com,9122691669,Chennai,Tamil Nadu,2022-04-13,Silver
+9,Anjali,Sharma,anjali.sharma93@example.com,,Ahmedabad,Gujarat,2022-04-14,Silver
+10,Sanjay,Khan,sanjay.khan38@example.com,9704828148,Lucknow,Uttar Pradesh,2022-04-15,Bronze
+11,Anjali,Bose,anjali.bose77@example.com,9015430391,Kanpur,Uttar Pradesh,2022-04-16,Silver
+12,Isha,Gupta,isha.gupta99@example.com,9782489638,Kolkata,West Bengal,2022-04-17,Silver
+13,Rahul,Iyer,rahul.iyer86@example.com,9787133150,Hyderabad,Telangana,2022-04-18,Silver
+14,Divya,Reddy,divya.reddy10@example.com,9031051834,Kanpur,Uttar Pradesh,2022-04-19,Silver
+15,Anjali,Yadav,anjali.yadav74@example.com,9376311656,Patna,Bihar,2022-04-20,Silver
+16,Manish,Verma,manish.verma84@example.com,9106513338,Ahmedabad,Gujarat,2022-04-21,Bronze
+17,Karan,Nair,karan.nair32@example.com,9178108013,Chennai,Tamil Nadu,2022-04-22,Bronze
+18,Sneha,Patel,sneha.patel8@example.com,9064746872,Hyderabad,Telangana,2022-04-23,Bronze
+19,Vivaan,Tiwari,vivaan.tiwari70@example.com,,Patna,Bihar,2022-04-24,Bronze
+20,Divya,Das,divya.das68@example.com,9812191361,Kolkata,West Bengal,2022-04-25,Gold
+21,Amit,Tiwari,amit.tiwari6@example.com,9699854353,Jaipur,Rajasthan,2022-04-26,Bronze
+22,Nikhil,Iyer,nikhil.iyer41@example.com,9107991183,Chennai,Tamil Nadu,2022-04-27,Bronze
+23,Komal,Joshi,komal.joshi32@example.com,9278498084,Lucknow,Uttar Pradesh,2022-04-28,Silver
+24,Swati,Yadav,swati.yadav15@example.com,9824493534,Pune,Maharashtra,2022-04-29,Silver
+25,Swati,Verma,swati.verma82@example.com,9400524278,Lucknow,Uttar Pradesh,2022-04-30,Bronze
+26,Aarav,Singh,aarav.singh89@example.com,9805982620,Lucknow,Uttar Pradesh,2022-05-01,Bronze
+27,Komal,Verma,komal.verma27@example.com,9158692322,Bengaluru,Karnataka,2022-05-02,Bronze
+28,Karan,Khan,karan.khan86@example.com,9342160733,Hyderabad,Telangana,2022-05-03,Gold
+29,Priya,Iyer,priya.iyer29@example.com,,Mumbai,Maharashtra,2022-05-04,Bronze
+30,Sanjay,Gupta,sanjay.gupta45@example.com,9685014294,Pune,Maharashtra,2022-05-05,Bronze
+31,Pooja,Joshi,pooja.joshi41@example.com,9816934060,Patna,Bihar,2022-05-06,Gold
+32,Anjali,Patel,anjali.patel56@example.com,,Bengaluru,Karnataka,2022-05-07,Gold
+33,Meera,Khan,meera.khan16@example.com,9484656482,Ahmedabad,Gujarat,2022-05-08,Bronze
+34,Neha,Mishra,neha.mishra73@example.com,9804436995,Jaipur,Rajasthan,2022-05-09,Bronze
+35,Nikhil,Patel,nikhil.patel61@example.com,9214895134,Kolkata,West Bengal,2022-05-10,Gold
+36,Rohan,Sharma,rohan.sharma32@example.com,9917693676,Kanpur,Uttar Pradesh,2022-05-11,Bronze
+37,Siddharth,Sharma,siddharth.sharma55@example.com,9870831727,Lucknow,Uttar Pradesh,2022-05-12,Silver
+38,Anjali,Pandey,anjali.pandey97@example.com,9986872774,Bengaluru,Karnataka,2022-05-13,Bronze
+39,Ishaan,Nair,ishaan.nair63@example.com,9471434558,Kolkata,West Bengal,2022-05-14,Bronze
+40,Amit,Mehta,amit.mehta20@example.com,9166587603,Patna,Bihar,2022-05-15,Bronze
+41,Swati,Tiwari,swati.tiwari3@example.com,9967054668,Patna,Bihar,2022-05-16,Silver
+42,Shreya,Pandey,shreya.pandey63@example.com,9670656272,Mumbai,Maharashtra,2022-05-17,Silver
+43,Komal,Mehta,komal.mehta73@example.com,9162720465,Jaipur,Rajasthan,2022-05-18,Silver
+44,Ananya,Mehta,ananya.mehta97@example.com,9641708053,Pune,Maharashtra,2022-05-19,Bronze
+45,Ishaan,Verma,ishaan.verma32@example.com,9092327193,Kanpur,Uttar Pradesh,2022-05-20,Silver
+46,Deepak,Joshi,deepak.joshi78@example.com,9124190496,Delhi,Delhi,2022-05-21,Platinum
+47,Rahul,Gupta,rahul.gupta89@example.com,9314919058,Jaipur,Rajasthan,2022-05-22,Silver
+48,Aditya,Bose,aditya.bose44@example.com,,Ahmedabad,Gujarat,2022-05-23,Gold
+49,Arjun,Agarwal,arjun.agarwal82@example.com,9726284987,Bengaluru,Karnataka,2022-05-24,Bronze
+50,Manish,Tiwari,manish.tiwari42@example.com,9147379965,Pune,Maharashtra,2022-05-25,Silver
+51,Ananya,Mishra,ananya.mishra28@example.com,9454948083,Chennai,Tamil Nadu,2022-05-26,Bronze
+52,Pooja,Das,pooja.das98@example.com,9777014363,Kolkata,West Bengal,2022-05-27,Silver
+53,Priya,Das,priya.das68@example.com,9855744431,Kolkata,West Bengal,2022-05-28,Bronze
+54,Arjun,Kapoor,arjun.kapoor24@example.com,9749894134,Patna,Bihar,2022-05-29,Bronze
+55,Vikram,Sharma,vikram.sharma69@example.com,9008427109,Patna,Bihar,2022-05-30,Silver
+56,Riya,Khan,riya.khan7@example.com,9711671902,Delhi,Delhi,2022-05-31,Gold
+57,Vikram,Gupta,vikram.gupta16@example.com,9699938677,Mumbai,Maharashtra,2022-06-01,Gold
+58,Pooja,Iyer,pooja.iyer80@example.com,,Jaipur,Rajasthan,2022-06-02,Silver
+59,Deepak,Patel,deepak.patel28@example.com,9123281206,Ahmedabad,Gujarat,2022-06-03,Silver
+60,Sneha,Iyer,sneha.iyer30@example.com,9471349361,Kanpur,Uttar Pradesh,2022-06-04,Bronze

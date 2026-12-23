@@ -1,0 +1,31 @@
+product_id,product_name,category,brand,unit_price,cost_price,stock_qty
+1,Wireless Mouse,Electronics,Logitech,799,469.21,68
+2,Mechanical Keyboard,Electronics,Redragon,2999,2269.22,18
+3,Bluetooth Speaker,Electronics,boAt,1999,1129.25,202
+4,USB-C Hub,Electronics,Ugreen,1499,939.73,191
+5,Noise Cancelling Headphones,Electronics,Sony,8999,6803.78,0
+6,Smart Watch,Electronics,Noise,3499,2730.26,112
+7,Power Bank 20000mAh,Electronics,Mi,1799,1045.38,176
+8,Webcam HD,Electronics,Logitech,2499,1564.43,103
+9,Cotton T-Shirt,Clothing,Roadster,599,470.62,128
+10,Slim Fit Jeans,Clothing,Levis,2199,1506.3,112
+11,Running Shoes,Clothing,Puma,3499,1994.82,10
+12,Winter Jacket,Clothing,Wildcraft,4299,3320.36,188
+13,Formal Shirt,Clothing,Van Heusen,1599,1008.3,64
+14,Sports Cap,Clothing,Nike,699,388.97,58
+15,Non-Stick Pan,Home & Kitchen,Prestige,1299,1026.83,214
+16,Electric Kettle,Home & Kitchen,Philips,1199,917.39,150
+17,Mixer Grinder,Home & Kitchen,Bajaj,3299,2598.61,195
+18,Dinner Set 24pc,Home & Kitchen,Borosil,2799,2009.88,68
+19,Water Bottle 1L,Home & Kitchen,Milton,499,346.34,195
+20,Air Fryer,Home & Kitchen,Havells,5999,4433.66,0
+21,Python Programming Book,Books,O'Reilly,899,600.2,166
+22,SQL Cookbook,Books,O'Reilly,1099,725.95,71
+23,Data Science Handbook,Books,Wiley,1399,832.93,149
+24,Atomic Habits,Books,Penguin,499,328.83,208
+25,Yoga Mat,Sports,Decathlon,899,604.97,23
+26,Dumbbell Set 10kg,Sports,Cult,2299,1534.59,104
+27,Badminton Racket,Sports,Yonex,1899,1202.69,171
+28,Cricket Bat,Sports,SG,3999,2304.02,41
+29,Football,Sports,Nivia,799,505.33,177
+30,Skipping Rope,Sports,Cosco,299,201.49,169

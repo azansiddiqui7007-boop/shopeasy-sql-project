@@ -1,0 +1,138 @@
+review_id,product_id,customer_id,rating,review_date,review_text
+1,28,9,5,2024-08-16,Worth every rupee
+2,29,57,4,2024-02-09,Pretty good value
+3,2,56,4,2024-11-23,Happy with purchase
+4,26,56,5,2023-01-17,Loved it
+5,22,20,5,2024-10-04,Loved it
+6,2,12,2,2026-01-10,Quality could be better
+7,1,43,5,2023-04-28,Excellent quality
+8,11,24,2,2025-10-09,
+9,4,60,3,2024-10-25,Average
+10,30,29,4,2024-09-15,Pretty good value
+11,5,53,4,2025-05-12,Happy with purchase
+12,24,29,4,2025-04-23,Happy with purchase
+13,16,20,5,2024-12-27,Highly recommended
+14,6,26,3,2025-06-11,Average
+15,3,21,1,2025-06-07,Stopped working quickly
+16,5,21,5,2023-02-24,
+17,29,3,3,2024-09-08,Average
+18,2,44,5,2025-08-02,Loved it
+19,12,30,4,2023-12-20,Pretty good value
+20,29,6,3,2025-03-01,Does the job
+21,8,51,4,2023-09-18,Happy with purchase
+22,8,5,1,2024-01-08,Stopped working quickly
+23,3,10,4,2025-07-24,Happy with purchase
+24,24,27,5,2025-09-06,Excellent quality
+25,11,34,4,2023-08-01,Good product
+26,22,21,2,2025-06-24,Not as expected
+27,16,35,4,2024-12-21,Happy with purchase
+28,25,20,5,2025-01-11,
+29,13,20,2,2025-08-08,
+30,20,18,2,2024-02-25,Quality could be better
+31,24,18,4,2023-07-05,Good product
+32,24,11,5,2025-09-22,Worth every rupee
+33,21,2,5,2024-10-05,Highly recommended
+34,27,29,3,2025-04-25,Does the job
+35,3,3,4,2025-04-26,Happy with purchase
+36,22,60,5,2024-10-30,Loved it
+37,19,18,4,2023-06-14,Happy with purchase
+38,7,3,5,2025-07-21,Worth every rupee
+39,11,3,3,2025-04-09,Average
+40,9,25,5,2025-08-28,Highly recommended
+41,3,6,2,2025-01-21,
+42,27,5,5,2025-12-05,Worth every rupee
+43,13,25,3,2025-08-27,Okay for the price
+44,5,32,4,2025-06-08,Pretty good value
+45,21,27,3,2024-11-29,Does the job
+46,8,44,5,2025-07-31,Highly recommended
+47,29,27,4,2024-07-28,Good product
+48,14,32,4,2025-10-14,Happy with purchase
+49,16,44,1,2025-08-17,Stopped working quickly
+50,8,40,3,2025-10-12,Does the job
+51,29,42,4,2024-03-10,
+52,3,16,4,2023-09-08,Good product
+53,7,57,3,2024-04-02,Average
+54,25,45,1,2024-01-02,Stopped working quickly
+55,15,56,5,2023-11-09,Worth every rupee
+56,21,48,4,2023-10-05,Happy with purchase
+57,17,5,5,2025-09-19,Worth every rupee
+58,17,49,4,2025-01-18,Pretty good value
+59,5,22,5,2023-09-24,Loved it
+60,10,43,3,2024-02-01,Does the job
+61,30,30,2,2025-10-05,Quality could be better
+62,13,56,2,2025-11-30,Not as expected
+63,28,35,3,2024-07-20,Does the job
+64,4,32,5,2025-10-14,Worth every rupee
+65,19,6,4,2025-05-21,Pretty good value
+66,22,2,4,2024-06-05,Happy with purchase
+67,21,29,5,2024-09-26,Worth every rupee
+68,30,60,4,2024-01-16,Good product
+69,1,48,5,2024-05-10,Excellent quality
+70,18,24,4,2025-04-20,Happy with purchase
+71,4,23,5,2024-09-29,Excellent quality
+72,21,5,4,2025-11-25,Good product
+73,18,44,1,2025-09-03,Very disappointed
+74,18,58,3,2025-08-11,Okay for the price
+75,13,49,4,2025-01-20,Pretty good value
+76,2,53,3,2024-06-22,Average
+77,18,38,4,2024-07-19,Pretty good value
+78,1,25,5,2025-08-31,Excellent quality
+79,3,18,5,2024-03-03,Excellent quality
+80,11,47,4,2025-07-20,Good product
+81,19,40,3,2025-07-12,Does the job
+82,8,43,5,2026-01-14,
+83,27,50,5,2025-05-19,Worth every rupee
+84,6,56,4,2025-08-04,Good product
+85,23,18,1,2023-06-28,Very disappointed
+86,19,35,3,2024-07-20,Does the job
+87,2,31,1,2023-08-23,Very disappointed
+88,11,29,5,2025-04-24,Worth every rupee
+89,11,44,4,2025-08-04,Pretty good value
+90,20,3,3,2023-05-04,Does the job
+91,29,5,2,2023-04-25,Quality could be better
+92,10,47,2,2025-08-05,
+93,27,6,5,2025-12-22,Highly recommended
+94,12,56,5,2023-10-29,Excellent quality
+95,28,24,5,2025-05-02,Worth every rupee
+96,29,60,5,2024-10-18,Loved it
+97,15,38,3,2024-08-22,Average
+98,30,11,5,2025-07-29,Excellent quality
+99,27,38,5,2025-03-05,Highly recommended
+100,21,11,3,2023-06-24,Average
+101,19,60,5,2024-02-01,Excellent quality
+102,26,54,1,2025-10-15,Stopped working quickly
+103,6,24,4,2025-10-04,Good product
+104,7,53,3,2024-01-31,Okay for the price
+105,22,42,4,2024-06-04,Pretty good value
+106,26,45,3,2024-04-05,Does the job
+107,19,31,2,2023-08-23,Not as expected
+108,3,40,3,2025-07-26,Average
+109,21,25,4,2024-01-23,Happy with purchase
+110,9,47,4,2025-09-03,Happy with purchase
+111,9,21,5,2024-04-29,
+112,12,49,4,2025-01-14,Pretty good value
+113,1,15,2,2025-11-20,Not as expected
+114,5,31,5,2023-08-30,Highly recommended
+115,28,12,3,2025-12-28,Average
+116,19,56,4,2025-11-19,Happy with purchase
+117,28,11,5,2024-11-28,Worth every rupee
+118,11,15,1,2023-07-24,Stopped working quickly
+119,12,5,3,2023-12-29,Average
+120,23,44,4,2025-07-20,Good product
+121,17,24,3,2025-04-09,Okay for the price
+122,12,60,5,2024-01-14,Loved it
+123,25,36,1,2025-06-20,Stopped working quickly
+124,5,40,5,2025-12-04,Highly recommended
+125,25,37,2,2024-10-19,Quality could be better
+126,23,48,1,2023-10-04,Very disappointed
+127,13,51,4,2026-01-01,Pretty good value
+128,12,3,4,2024-09-09,Good product
+129,15,57,4,2024-02-08,Happy with purchase
+130,16,25,3,2024-01-19,Okay for the price
+131,18,32,2,2024-12-07,Quality could be better
+132,28,47,3,2024-03-13,
+133,28,3,4,2023-05-24,Pretty good value
+134,22,9,1,2025-10-25,
+135,23,38,5,2024-09-07,Loved it
+136,5,29,2,2025-05-28,
+137,17,60,4,2024-10-17,Pretty good value
